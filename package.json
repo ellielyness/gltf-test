@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "three": "^0.184.0",
+    "three-addons": "^1.2.0"
+  },
+  "devDependencies": {
+    "vite": "^8.0.11"
+  }
+}
